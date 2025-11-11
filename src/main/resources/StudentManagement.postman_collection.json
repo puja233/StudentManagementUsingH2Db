@@ -1,0 +1,64 @@
+{
+	"info": {
+		"_postman_id": "52b88233-d99d-4778-a768-797720b39928",
+		"name": "StudentManagement",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "32536858"
+	},
+	"item": [
+		{
+			"name": "Add Student",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n\t\"name\": \"student 1\",\r\n\t\"grade\": \"A\",\r\n\t\"school_name\": \"ABC\",\r\n    \"mobile_number\": \"9999999999\"\r\n\t\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:8082/api/student/addStudent"
+			},
+			"response": []
+		},
+		{
+			"name": "Get Student by Id",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:8082/api/student/getStudentDetailsbyId/1"
+			},
+			"response": []
+		},
+		{
+			"name": "ViewReceipt",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:8082/api/transaction/viewReceipt/1"
+			},
+			"response": []
+		},
+		{
+			"name": "Collect Fees",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"referenceId\": \"ref1\",\r\n    \"cardNumber\": \"1111 2222 3333 4444\",\r\n    \"cardType\": \"MasterCard\",\r\n    \"currency\": \"AED\",\r\n    \"feesAmount\": 500.0,\r\n    \"status\": \"Paid\",\r\n    \"studentId\": 1\r\n       \r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:8082/api/transaction/collectFees"
+			},
+			"response": []
+		}
+	]
+}
